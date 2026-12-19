@@ -86,3 +86,11 @@ The main goal of FrameFlow is to understand frontend-backend integration, REST A
 Priyanshu Mehra
 
 GitHub: https://github.com/Priyanshumehra05
+
+## Screenshots
+
+### Upload Page
+![Upload Page](screenshots/upload.png)
+
+### Feed Page
+![Feed Page](screenshots/feed.png)
